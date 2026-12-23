@@ -1,0 +1,7 @@
+/api/admin-auth /.netlify/functions/admin-auth 200
+/api/bookings /.netlify/functions/bookings 200
+/api/admin-bookings /.netlify/functions/admin-bookings 200
+/api/cars /.netlify/functions/cars 200
+/api/admin-cars /.netlify/functions/admin-cars 200
+/admin /index.html 200
+/admin/ /index.html 200
